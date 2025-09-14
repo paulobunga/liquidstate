@@ -1,0 +1,55 @@
+{
+  "name": "liquidstate",
+  "version": "1.0.0",
+  "description": "A Zustand-inspired state management library for SolidJS",
+  "type": "module",
+  "main": "dist/liquidstate.js",
+  "module": "dist/liquidstate.js",
+  "types": "dist/liquidstate.d.ts",
+  "files": [
+    "dist",
+    "src",
+    "README.md",
+    "USER_GUIDE.md",
+    "QUICK_START.md",
+    "CONTRIBUTING.md",
+    "CHANGELOG.md",
+    "SECURITY.md",
+    "LICENSE"
+  ],
+  "scripts": {
+    "dev": "vite",
+    "build": "vite build",
+    "test": "vitest",
+    "preview": "vite preview"
+  },
+  "keywords": [
+    "solidjs",
+    "state-management",
+    "zustand",
+    "typescript",
+    "reactive",
+    "store"
+  ],
+  "author": "Paul Obunga",
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/paulobunga/liquidstate.git"
+  },
+  "bugs": {
+    "url": "https://github.com/paulobunga/liquidstate/issues"
+  },
+  "homepage": "https://github.com/paulobunga/liquidstate#readme",
+  "peerDependencies": {
+    "solid-js": "^1.8.0"
+  },
+  "devDependencies": {
+    "jsdom": "^27.0.0",
+    "solid-js": "^1.8.0",
+    "typescript": "^5.0.0",
+    "vite": "^5.0.0",
+    "vite-plugin-solid": "^2.9.0",
+    "vitest": "^1.6.0"
+  }
+}

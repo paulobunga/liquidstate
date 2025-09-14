@@ -1,0 +1,89 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width,initial-scale=1.0" />
+  <title>Liquidstate Demo</title>
+  <script src="https://cdn.tailwindcss.com"></script>
+  <script>
+    tailwind.config = {
+      theme: {
+        extend: {
+          colors: {
+            primary: {
+              50: '#e3f2fd',
+              100: '#bbdefb',
+              200: '#90caf9',
+              300: '#64b5f6',
+              400: '#42a5f5',
+              500: '#2196f3',
+              600: '#1e88e5',
+              700: '#1976d2',
+              800: '#1565c0',
+              900: '#0d47a1',
+            },
+            secondary: {
+              50: '#e8f5e8',
+              100: '#c8e6c8',
+              200: '#a5d6a7',
+              300: '#81c784',
+              400: '#66bb6a',
+              500: '#4caf50',
+              600: '#43a047',
+              700: '#388e3c',
+              800: '#2e7d32',
+              900: '#1b5e20',
+            },
+            accent: {
+              50: '#fff3e0',
+              100: '#ffe0b2',
+              200: '#ffcc80',
+              300: '#ffb74d',
+              400: '#ffa726',
+              500: '#ff9800',
+              600: '#fb8c00',
+              700: '#f57c00',
+              800: '#ef6c00',
+              900: '#e65100',
+            }
+          },
+          animation: {
+            'bounce-slow': 'bounce 2s infinite',
+            'pulse-slow': 'pulse 3s infinite',
+            'spin-slow': 'spin 3s linear infinite',
+          }
+        }
+      }
+    }
+  </script>
+  <style>
+    .btn-primary {
+      @apply bg-primary-500 hover:bg-primary-600 text-white font-bold py-2 px-4 rounded-lg transition-all duration-200 shadow-md hover:shadow-lg;
+    }
+    
+    .btn-secondary {
+      @apply bg-secondary-500 hover:bg-secondary-600 text-white font-bold py-2 px-4 rounded-lg transition-all duration-200 shadow-md hover:shadow-lg;
+    }
+    
+    .btn-accent {
+      @apply bg-accent-500 hover:bg-accent-600 text-white font-bold py-2 px-4 rounded-lg transition-all duration-200 shadow-md hover:shadow-lg;
+    }
+    
+    .btn-danger {
+      @apply bg-red-500 hover:bg-red-600 text-white font-bold py-2 px-4 rounded-lg transition-all duration-200 shadow-md hover:shadow-lg;
+    }
+    
+    .card {
+      @apply bg-white rounded-xl shadow-lg border border-gray-200 p-6;
+    }
+    
+    .input-field {
+      @apply w-full px-4 py-2 border border-gray-300 rounded-lg focus:ring-2 focus:ring-primary-500 focus:border-transparent transition-all duration-200;
+    }
+  </style>
+</head>
+<body>
+<div id="root"></div>
+<script type="module" src="/examples/CounterDemo.tsx"></script>
+</body>
+</html>
